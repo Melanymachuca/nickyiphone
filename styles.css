@@ -1,0 +1,83 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0a0a0a;
+  color: white;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+/* NAV */
+nav {
+  padding: 20px;
+}
+
+nav a {
+  margin: 10px;
+  padding: 10px 20px;
+  background: #ff4d6d;
+  border-radius: 20px;
+  text-decoration: none;
+  color: white;
+}
+
+/* TITULO */
+.titulo {
+  font-size: 60px;
+  font-weight: bold;
+  background: linear-gradient(90deg, #00fff7, #ff00aa, #00fff7);
+  background-size: 300%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: brillo 5s infinite;
+  text-shadow: 0 0 20px rgba(255,0,170,0.6);
+}
+
+@keyframes brillo {
+  0% { background-position: 0%; }
+  100% { background-position: 300%; }
+}
+
+/* BOTONES */
+.btn {
+  display: inline-block;
+  margin: 10px;
+  padding: 12px 20px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: white;
+}
+
+.whatsapp { background: #25D366; }
+.instagram { background: #ff4d6d; }
+
+/* CATÁLOGO */
+.catalogo {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #1a1a1a;
+  padding: 20px;
+  border-radius: 15px;
+  width: 250px;
+  box-shadow: 0 0 15px rgba(255,0,170,0.3);
+}
+
+.card button {
+  background: #25D366;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  color: white;
+}
+
+/* FONDO IPHONES FLOTANTES */
+.fondo {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;

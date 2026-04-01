@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>iPhones Nicky</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #0a0a0a;
+  color: white;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+/* FONDO BRILLOS */
+.fondo {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+.brillo {
+  position: absolute;
+  width: 5px;
+  height: 5px;
+  background: white;
+  border-radius: 50%;
+  box-shadow: 0 0 10px #ff00aa, 0 0 20px #00fff7;
+  animation: flotar 10s linear infinite;
+}
+
+@keyframes flotar {
+  0% { transform: translateY(100vh); opacity: 0; }
+  50% { opacity: 1; }
+  100% { transform: translateY(-10vh); opacity: 0; }
+}
+
+/* NAV */
+nav {
+  padding: 20px;
+}
+
+nav a {
+  margin: 10px;
+  padding: 10px 20px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 20px;
+  text-decoration: none;
+  color: white;
+  backdrop-filter: blur(10px);
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background: #ff00aa;
+}
+
+/* BANNER */
+.banner {
+  background: linear-gradient(90deg, #ff00aa, #ff4d6d);
+  padding: 10px;
+  font-weight: bold;
+  animation: brilloBanner 2s infinite alternate;
+}
+
+@keyframes brilloBanner {
+  from { opacity: 0.7; }
+  to { opacity: 1; }
+}
+
+/* TITULO */
+.titulo {
+  font-size: 60px;
+  font-weight: bold;
+  background: linear-gradient(90deg, #00fff7, #ff00aa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* BOTONES */
+.btn {
+  display: inline-block;
+  margin: 10px;
+  padding: 12px 20px;
+  border-radius: 12px;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+}
+
+.whatsapp { background: #25D366; }
+.instagram { background: #E1306C; }
+.grupo { background: #ff00aa; }
+
+/* SECCIONES */
+section {
+  margin: 50px 20px;
+}
+
+/* PRESENTACION */
+.presentacion {
+  max-width: 800px;
+  margin: auto;
+  font-size: 18px;
+  line-height: 1.6;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(15px);
+  padding: 25px;
+  border-radius: 15px;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+/* CATALOGO */
+.catalogo {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(15px);
+  padding: 20px;
+  border-radius: 20px;
+  width: 260px;
+  transition: 0.3s;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 0 25px #ff00aa;
+}
+
+.card button {
+  margin-top: 10px;
+  background: #25D366;
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+}
+
+/* BOTON WHATSAPP FLOTANTE */
+.wsp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  padding: 15px;
+  border-radius: 50%;
+  font-size: 20px;
+  text-decoration: none;
+  color: white;
+  box-shadow: 0 0 20px #25D366;
+}
+
+/* FOOTER */
+footer {
+  margin-top: 50px;
+  padding: 20px;
+  font-size: 14px;
+  opacity: 0.7;
+}
+</style>
+</head>
+
+<body>
+
+<div class="fondo" id="fondo"></div>
+
+<div class="banner">
+🔥 10% de descuento en tu primera compra 🔥
+</div>
+
+<nav>
+  <a href="#">Inicio</a>
+  <a href="#">Quiénes somos</a>
+  <a href="#">Catálogo</a>
+</nav>
+
+<h1 class="titulo">iPhones Nicky</h1>
+<p>Tu tienda de iPhones premium</p>
+
+<a href="https://wa.me/5491126491583" class="btn whatsapp">WhatsApp</a>
+<a href="https://www.instagram.com/iphone_nicky" class="btn instagram">Instagram</a>
+<a href="https://chat.whatsapp.com/LqzbTjXDN9aKNKnUg1aE70" class="btn grupo">Grupo WhatsApp</a>
+
+<section>
+  <h2>Quiénes somos</h2>
+  <div class="presentacion">
+    <p>Mi nombre es Nicole Machuca, emprendedora y fundadora de iPhones Nicky.</p>
+    <p>Nos especializamos en la venta de iPhones originales, nuevos y usados, todos verificados para garantizar calidad.</p>
+    <p>Brindamos atención personalizada, asesoramiento y una compra segura y confiable.</p>
+    <p>Trabajamos con compromiso, transparencia y responsabilidad para cada cliente.</p>
+  </div>
+</section>
+
+<section>
+  <h2>¿Por qué elegirnos?</h2>
+
+  <div class="catalogo">
+
+    <div class="card">
+      <h3>✔ Equipos originales</h3>
+      <p>Todos nuestros iPhones son 100% originales y verificados.</p>
+    </div>
+
+    <div class="card">
+      <h3>🔒 Compra segura</h3>
+      <p>Transacciones confiables con atención personalizada.</p>
+    </div>
+
+    <div class="card">
+      <h3>🚀 Atención rápida</h3>
+      <p>Respondemos al instante por WhatsApp.</p>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <h2>Catálogo</h2>
+
+  <div class="catalogo">
+
+    <div class="card">
+      <h3>iPhone 15</h3>
+      <p>Consultar precio</p>
+      <button onclick="consultar('iPhone 15')">Consultar</button>
+    </div>
+
+    <div class="card">
+      <h3>iPhone 16</h3>
+      <p>Consultar precio</p>
+      <button onclick="consultar('iPhone 16')">Consultar</button>
+    </div>
+
+    <div class="card">
+      <h3>iPhone 17</h3>
+      <p>Consultar precio</p>
+      <button onclick="consultar('iPhone 17')">Consultar</button>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <h2>Opiniones de clientes</h2>
+
+  <div class="catalogo">
+
+    <div class="card">
+      <p>"Excelente atención, súper confiable."</p>
+      <strong>- Cliente</strong>
+    </div>
+
+    <div class="card">
+      <p>"Mi iPhone llegó perfecto, recomiendo."</p>
+      <strong>- Cliente</strong>
+    </div>
+
+    <div class="card">
+      <p>"Muy buena experiencia, volvería a comprar."</p>
+      <strong>- Cliente</strong>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+© 2026 iPhones Nicky - Todos los derechos reservados
+</footer>
+
+<a href="https://wa.me/5491126491583" class="wsp-float">💬</a>
+
+<script>
+function consultar(modelo) {
+  let mensaje = "Hola, quiero consultar por el " + modelo;
+  window.open("https://wa.me/5491126491583?text=" + encodeURIComponent(mensaje));
+}
+
+// GENERAR BRILLOS
+const fondo = document.getElementById("fondo");
+
+for (let i = 0; i < 40; i++) {
+  let div = document.createElement("div");
+
+  div.classList.add("brillo");
+  div.style.left = Math.random() * 100 + "%";
+  div.style.animationDuration = (5 + Math.random() * 5) + "s";
+  div.style.animationDelay = Math.random() * 5 + "s";
+
+  fondo.appendChild(div);
+}
+</script>
+
+</body>
+</html>
